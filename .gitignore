@@ -1,0 +1,10 @@
+# KiCad local history and autosaves
+.history/
+_autosave-*
+*-backups/
+
+# KiCad lock files (only exist while a file is open)
+~*.lck
+
+# KiCad footprint cache
+fp-info-cache
