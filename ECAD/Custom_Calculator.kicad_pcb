@@ -90,7 +90,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "009f1b99-470b-40f1-942b-44d0e500cc2b")
-		(at 281 58.88 -90)
+		(at 284 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D81"
@@ -392,7 +392,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "027442a9-230c-462d-8a05-bf979ff74550")
-		(at 86 117.38 -90)
+		(at 89 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D24"
@@ -694,7 +694,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "0536ae5f-c428-4744-9aaf-2e57d1f4c51f")
-		(at 164 97.88 -90)
+		(at 167 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D47"
@@ -996,7 +996,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "079f2d5a-37cd-4655-9b0b-f7d38f2cc5e7")
-		(at 158 60.5)
+		(at 161 78.5)
 		(property "Reference" "SW45"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -1217,7 +1217,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "0b6a5266-bf0e-49dc-acd0-1c12781960ea")
-		(at 203 58.88 -90)
+		(at 206 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D57"
@@ -1519,7 +1519,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "0d990167-27ac-432b-8252-59343de161ca")
-		(at 119 21.5)
+		(at 122 39.5)
 		(property "Reference" "SW31"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -1740,7 +1740,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "0edbe878-8f34-49d2-85b9-5fb07f1fb651")
-		(at 164 39.38 -90)
+		(at 167 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D44"
@@ -2042,7 +2042,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "100156ec-a051-422a-9aa5-441223cb342b")
-		(at 281 39.38 -90)
+		(at 284 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D80"
@@ -2344,7 +2344,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "134bd27f-260e-4070-8cfa-2cc0f8bc1605")
-		(at 138.5 21.5)
+		(at 141.5 39.5)
 		(property "Reference" "SW37"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -2565,7 +2565,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "13ad2b84-2864-411e-9866-496290c5c15c")
-		(at 300.5 78.38 -90)
+		(at 303.5 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D88"
@@ -2867,7 +2867,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "13c31a89-09fa-4e55-818b-6d78ed5da6ab")
-		(at 255.5 80)
+		(at 258.5 98)
 		(property "Reference" "SW76"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -3088,7 +3088,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "155818ff-9f77-4507-8360-44ab55ca0652")
-		(at 197 41)
+		(at 200 59)
 		(property "Reference" "SW56"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -3309,7 +3309,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "16fb13a1-af92-402e-9c1f-60f51ed1256f")
-		(at 275 21.5)
+		(at 278 39.5)
 		(property "Reference" "SW79"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -3530,7 +3530,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "1707918e-2208-45c2-aeb5-c12efc89d886")
-		(at 47 78.38 -90)
+		(at 50 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D10"
@@ -3832,7 +3832,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "172e963e-15ec-4a52-a0cd-22e757dd10b3")
-		(at 66.5 19.88 -90)
+		(at 69.5 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D13"
@@ -4134,7 +4134,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "17f93a60-a87d-4acc-8910-df85e26c2bab")
-		(at 105.5 19.88 -90)
+		(at 108.5 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D25"
@@ -4436,7 +4436,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "18e266e0-9ade-4602-9772-fa58cdd29340")
-		(at 281 78.38 -90)
+		(at 284 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D82"
@@ -4738,7 +4738,7 @@
 	(footprint "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
 		(layer "F.Cu")
 		(uuid "1ed26d6c-6e12-41a8-8a2c-01c1ccbf3a18")
-		(at 236.91 227.45)
+		(at 376.75246 52.307723 180)
 		(descr "THT pad as test Point, diameter 3.0mm, hole diameter 1.5mm")
 		(tags "test point THT pad")
 		(property "Reference" "TP1"
@@ -4764,7 +4764,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4777,7 +4777,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -4834,7 +4834,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0)
+			(at 0 0 180)
 			(size 3 3)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -4849,7 +4849,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "1f3bb2f3-343c-412c-b8ab-68c68d65203d")
-		(at 177.5 21.5)
+		(at 180.5 39.5)
 		(property "Reference" "SW49"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -5070,7 +5070,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "1fd72012-3daa-4c1b-a505-1053f4cba38b")
-		(at 177.5 99.5)
+		(at 180.5 117.5)
 		(property "Reference" "SW53"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -5291,7 +5291,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "2178b78a-353a-4dcb-a2e5-c9a2d1a3e640")
-		(at 144.5 58.88 -90)
+		(at 147.5 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D39"
@@ -5593,7 +5593,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "21ba9a4d-0795-4626-8a81-843efef808d9")
-		(at 255.5 41)
+		(at 258.5 59)
 		(property "Reference" "SW74"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -5814,7 +5814,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "237c4260-a03d-48ff-bbae-0f44a16e772c")
-		(at 242 117.38 -90)
+		(at 245 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D72"
@@ -6116,7 +6116,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "23c80a74-e857-47bf-8746-b7a5a79151d0")
-		(at 183.5 78.38 -90)
+		(at 186.5 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D52"
@@ -6418,7 +6418,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "23dc3afa-b41d-44d8-861b-5a6c9f02fff9")
-		(at 66.5 97.88 -90)
+		(at 69.5 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D17"
@@ -6720,7 +6720,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "24e9eae2-7184-4b98-9a06-126e7d1b5abc")
-		(at 80 41)
+		(at 83 59)
 		(property "Reference" "SW20"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -6941,7 +6941,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "2764e89f-0216-40af-8d4f-852acac6d83b")
-		(at 21.5 21.5)
+		(at 24.5 39.5)
 		(property "Reference" "SW1"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -7162,7 +7162,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "27d3c1c7-f387-43ec-9823-ae5180b2b9a4")
-		(at 99.5 41)
+		(at 102.5 59)
 		(property "Reference" "SW26"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -7383,7 +7383,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "2844596c-ab5c-432c-bfc5-da2808764fbb")
-		(at 261.5 58.88 -90)
+		(at 264.5 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D75"
@@ -7685,7 +7685,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "298af100-4267-4542-a526-9992b3d67da3")
-		(at 275 99.5)
+		(at 278 117.5)
 		(property "Reference" "SW83"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -7906,7 +7906,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "2b76a2e3-e15a-451a-a9b7-7b83b213efd8")
-		(at 275 60.5)
+		(at 278 78.5)
 		(property "Reference" "SW81"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -8127,7 +8127,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "2cdd2027-0c02-48c7-94e9-835271beeb56")
-		(at 27.5 97.88 -90)
+		(at 30.5 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D5"
@@ -8429,7 +8429,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "2e4fdebf-730f-467c-8304-3c18f8849bf6")
-		(at 216.5 60.5)
+		(at 219.5 78.5)
 		(property "Reference" "SW63"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -8650,7 +8650,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "2ff148f7-ce8a-4f74-b4b3-6b9a0b228378")
-		(at 144.5 19.88 -90)
+		(at 147.5 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D37"
@@ -8952,7 +8952,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "307cd1c7-88fd-4742-9684-242de0002694")
-		(at 261.5 39.38 -90)
+		(at 264.5 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D74"
@@ -9254,7 +9254,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "3109cfff-c306-4d82-80db-929e4a785a11")
-		(at 158 41)
+		(at 161 59)
 		(property "Reference" "SW44"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -9475,7 +9475,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "32cf06d9-f1af-4c49-a06e-b0f69fc44bdf")
-		(at 80 80)
+		(at 83 98)
 		(property "Reference" "SW22"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -9696,7 +9696,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "34092ff5-017d-408a-960b-53d6e80d92e3")
-		(at 144.5 39.38 -90)
+		(at 147.5 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D38"
@@ -9998,7 +9998,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "34794326-312a-43b3-a37d-f49630a78d0f")
-		(at 86 58.88 -90)
+		(at 89 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D21"
@@ -10300,7 +10300,7 @@
 	(footprint "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
 		(layer "F.Cu")
 		(uuid "3aec3c6c-94bd-4734-951a-91a9e5c44ca1")
-		(at 236.91 247.65)
+		(at 376.75246 32.107723 180)
 		(descr "THT pad as test Point, diameter 3.0mm, hole diameter 1.5mm")
 		(tags "test point THT pad")
 		(property "Reference" "TP5"
@@ -10326,7 +10326,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -10339,7 +10339,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -10396,7 +10396,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0)
+			(at 0 0 180)
 			(size 3 3)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -10411,7 +10411,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "3e04a263-ffd9-4f21-9ae8-05f08b1073bd")
-		(at 144.5 78.38 -90)
+		(at 147.5 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D40"
@@ -10713,7 +10713,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "3e29d6f6-e88b-4858-81ae-e9df50c2b9e3")
-		(at 294.5 21.5)
+		(at 297.5 39.5)
 		(property "Reference" "SW85"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -10934,7 +10934,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "406f6a0d-46ee-461a-8d1f-0304b6e6d61d")
-		(at 320 97.88 -90)
+		(at 323 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D93"
@@ -11236,7 +11236,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "439c3f0f-e908-4257-bb6f-ac1c74114a80")
-		(at 144.5 97.88 -90)
+		(at 147.5 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D41"
@@ -11538,7 +11538,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "48345680-5d2a-4622-a4b9-2bd3570531f2")
-		(at 99.5 99.5)
+		(at 102.5 117.5)
 		(property "Reference" "SW29"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -11759,7 +11759,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4bbd24f5-c670-48b5-8c7f-e3783cb26a0f")
-		(at 281 97.88 -90)
+		(at 284 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D83"
@@ -12061,7 +12061,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "4d346b01-8878-4130-8298-cb40a7614704")
-		(at 314 80)
+		(at 317 98)
 		(property "Reference" "SW92"
 			(at 0 -3.525 0)
 			(layer "Dwgs.User")
@@ -12074,7 +12074,7 @@
 			)
 		)
 		(property "Value" "SW_SPST"
-			(at 0 -7.9625 0)
+			(at 64.28996 -32.692277 90)
 			(layer "Dwgs.User")
 			(uuid "a34569db-f7e1-47c9-a196-90ec9f2332ec")
 			(effects
@@ -12282,7 +12282,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "4d633e6b-45d7-49ce-9e39-74d84eebf522")
-		(at 80 60.5)
+		(at 83 78.5)
 		(property "Reference" "SW21"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -12503,7 +12503,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "4dd99cc5-1557-4c34-955e-8edf0ecf8d51")
-		(at 105.5 39.38 -90)
+		(at 108.5 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D26"
@@ -12805,7 +12805,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "4e3d6403-0d7a-4a08-b9c4-8e3f4b09939f")
-		(at 275 80)
+		(at 278 98)
 		(property "Reference" "SW82"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -13026,7 +13026,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "500beb0b-aa1d-48d9-b991-7dd7c485e76c")
-		(at 236 119)
+		(at 239 137)
 		(property "Reference" "SW72"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -13247,7 +13247,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "51c40d44-97df-4797-8652-05bbb97cddd5")
-		(at 216.5 41)
+		(at 219.5 59)
 		(property "Reference" "SW62"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -13468,7 +13468,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "546c1255-b286-47ee-9fe0-281e21a6e05f")
-		(at 294.5 99.5)
+		(at 297.5 117.5)
 		(property "Reference" "SW89"
 			(at 0 -3.525 0)
 			(layer "Dwgs.User")
@@ -13689,7 +13689,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "5511ea4a-efdb-4cda-bdd2-100919b097af")
-		(at 197 99.5)
+		(at 200 117.5)
 		(property "Reference" "SW59"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -13910,7 +13910,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "55b65472-b8bf-4e8d-8f6c-cf6aeb8f0330")
-		(at 261.5 78.38 -90)
+		(at 264.5 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D76"
@@ -14212,7 +14212,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "571f8839-dcc1-4fc1-96f2-a5196ff89d76")
-		(at 197 60.5)
+		(at 200 78.5)
 		(property "Reference" "SW57"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -14433,7 +14433,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "57540875-edb2-4031-9b2b-62b233dac935")
-		(at 66.5 78.38 -90)
+		(at 69.5 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D16"
@@ -14735,7 +14735,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "57798ef3-6ab0-4fce-9ab0-bcf131c85f0b")
-		(at 216.5 21.5)
+		(at 219.5 39.5)
 		(property "Reference" "SW61"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -14956,7 +14956,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "5872179b-eb6f-4ae4-9f3d-225ae5a3ef29")
-		(at 222.5 117.38 -90)
+		(at 225.5 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D66"
@@ -15258,7 +15258,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "59f340fa-f9c1-48dc-a288-b6fa52f1418b")
-		(at 138.5 80)
+		(at 141.5 98)
 		(property "Reference" "SW40"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -15479,7 +15479,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "5a4a8384-2019-4097-b1f7-49f48e06b875")
-		(at 300.5 117.38 -90)
+		(at 303.5 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D90"
@@ -15781,7 +15781,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "5b42d540-501c-4054-bf98-babb3fd29f20")
-		(at 125 97.88 -90)
+		(at 128 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D35"
@@ -16083,7 +16083,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "5cae650a-f29f-4391-b358-8357fe693220")
-		(at 236 60.5)
+		(at 239 78.5)
 		(property "Reference" "SW69"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -16304,7 +16304,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "5de5da35-615c-4fc9-9fe9-8f04ed4210b2")
-		(at 183.5 58.88 -90)
+		(at 186.5 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D51"
@@ -16606,7 +16606,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "5f91ce21-ded0-4978-8114-1163b653627d")
-		(at 255.5 60.5)
+		(at 258.5 78.5)
 		(property "Reference" "SW75"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -16827,7 +16827,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "604663ee-c96a-4228-9cfb-c623dcbb38b9")
-		(at 119 41)
+		(at 122 59)
 		(property "Reference" "SW32"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -17048,7 +17048,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "64291f6e-2ff4-408a-a22a-7fec96e08493")
-		(at 60.5 41)
+		(at 63.5 59)
 		(property "Reference" "SW14"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -17269,7 +17269,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "64f92226-1bcc-4d39-b0fb-d1d3f560fdfe")
-		(at 235.96 279.6)
+		(at 339.92 90.15)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R4"
@@ -17460,7 +17460,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "654ef21d-5e4b-418b-9006-945ebd1fc85d")
-		(at 41 21.5)
+		(at 44 39.5)
 		(property "Reference" "SW7"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -17681,7 +17681,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "657fcc8f-a73e-421f-9565-79b103fffb0d")
-		(at 119 119)
+		(at 122 137)
 		(property "Reference" "SW36"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -17902,7 +17902,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "66030b3e-d559-430a-bc4b-915af49b5b25")
-		(at 125 39.38 -90)
+		(at 128 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D32"
@@ -18204,7 +18204,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "66722374-1aa6-42ac-9d5f-8633af26f93f")
-		(at 138.5 60.5)
+		(at 141.5 78.5)
 		(property "Reference" "SW39"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -18425,7 +18425,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "671d0ab8-6bb1-4b5e-8159-cf941bf8f746")
-		(at 222.5 58.88 -90)
+		(at 225.5 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D63"
@@ -18727,7 +18727,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "67640a78-d282-4fbf-b1ca-c4d97f20d353")
-		(at 203 39.38 -90)
+		(at 206 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D56"
@@ -19029,7 +19029,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "676856e5-e187-4a13-b2a2-e45174607ae7")
-		(at 47 19.88 -90)
+		(at 50 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D7"
@@ -19331,7 +19331,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "6a2bee8a-456b-485e-80d0-45aca2abcd0f")
-		(at 41 80)
+		(at 44 98)
 		(property "Reference" "SW10"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -19552,7 +19552,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "6a39803a-0b54-4be2-b09f-fb4cc243c400")
-		(at 222.5 78.38 -90)
+		(at 225.5 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D64"
@@ -19854,7 +19854,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "6b0e2455-dc9c-475a-8f74-594094899f0a")
-		(at 138.5 99.5)
+		(at 141.5 117.5)
 		(property "Reference" "SW41"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -20075,7 +20075,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "6c707292-dc42-463e-bbe2-273a4694909f")
-		(at 294.5 41)
+		(at 297.5 59)
 		(property "Reference" "SW86"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -20296,7 +20296,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "6f332bed-853c-4b7b-8f08-81d14e456798")
-		(at 144.5 117.38 -90)
+		(at 147.5 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D42"
@@ -20598,7 +20598,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "6fcbcd7f-3db2-4f6f-8efe-f6574f5bb429")
-		(at 255.5 21.5)
+		(at 258.5 39.5)
 		(property "Reference" "SW73"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -20819,7 +20819,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "729aa43e-0e72-485e-b45d-76a81e6426c5")
-		(at 80 21.5)
+		(at 83 39.5)
 		(property "Reference" "SW19"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -21040,7 +21040,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "72d522ff-c69e-42c8-b207-6695b3867e51")
-		(at 236 80)
+		(at 239 98)
 		(property "Reference" "SW70"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -21261,7 +21261,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "76800f93-396d-4bd1-af1d-42692f151421")
-		(at 255.5 119)
+		(at 258.5 137)
 		(property "Reference" "SW78"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -21482,7 +21482,7 @@
 	(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 		(layer "F.Cu")
 		(uuid "76c0c8db-928e-4843-82ca-b3d4e359a986")
-		(at 249.27 267.45)
+		(at 353.23 78)
 		(descr "C, Disc series, Radial, pin pitch=5.00mm, diameter*width=5*2.5mm^2, Capacitor, http://cdn-reichelt.de/documents/datenblatt/B300/DS_KERKO_TC.pdf")
 		(tags "C Disc series Radial pin pitch 5.00mm diameter 5mm width 2.5mm Capacitor")
 		(property "Reference" "C1"
@@ -21682,7 +21682,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "77b952f4-c859-4c55-b18e-f3850c091afe")
-		(at 203 78.38 -90)
+		(at 206 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D58"
@@ -21984,7 +21984,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "79d3bc60-dbfe-42e9-ac58-10965bd0d9ec")
-		(at 60.5 99.5)
+		(at 63.5 117.5)
 		(property "Reference" "SW17"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -22205,7 +22205,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "7b91cf7a-71d1-41cc-b6ca-38e8bc1ef3f3")
-		(at 86 78.38 -90)
+		(at 89 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D22"
@@ -22507,7 +22507,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "7b91e535-9185-4ccd-98a7-caed31eff965")
-		(at 197 80)
+		(at 200 98)
 		(property "Reference" "SW58"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -22728,7 +22728,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "7f25fe38-6cb6-4123-988a-41e85afedf91")
-		(at 320 78.38 -90)
+		(at 323 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D92"
@@ -23030,7 +23030,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "7f5092da-391b-4e09-a92f-f6e1e35f47af")
-		(at 27.5 117.38 -90)
+		(at 30.5 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D6"
@@ -23332,7 +23332,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "803be71a-9e76-4baf-9e46-ab46f5304fc6")
-		(at 177.5 60.5)
+		(at 180.5 78.5)
 		(property "Reference" "SW51"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -23553,7 +23553,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "804cc2b6-44f1-41d2-b7f2-7b8382768c16")
-		(at 314 99.5)
+		(at 317 117.5)
 		(property "Reference" "SW93"
 			(at 0 -3.525 0)
 			(layer "Dwgs.User")
@@ -23774,7 +23774,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "8117208f-fcc2-453a-85e9-2ea3dc9b7dcc")
-		(at 80 99.5)
+		(at 83 117.5)
 		(property "Reference" "SW23"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -23995,7 +23995,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "82430d7c-2f2c-418b-a3eb-800408ea91fe")
-		(at 60.5 119)
+		(at 63.5 137)
 		(property "Reference" "SW18"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -24216,7 +24216,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "8260f885-53f5-4222-94c6-197f96a16e42")
-		(at 275 119)
+		(at 278 137)
 		(property "Reference" "SW84"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -24437,7 +24437,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "82b36bb6-72c5-427c-b1c7-057d239d9990")
-		(at 105.5 58.88 -90)
+		(at 108.5 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D27"
@@ -24739,7 +24739,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "83abcf96-0198-42c9-bd99-52f90ae5f9cf")
-		(at 236 99.5)
+		(at 239 117.5)
 		(property "Reference" "SW71"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -24960,7 +24960,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "84d642b3-a019-4062-a14d-ac1db706f0aa")
-		(at 27.5 19.88 -90)
+		(at 30.5 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D1"
@@ -25262,7 +25262,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "86b14da9-f110-4c63-8464-b20090b7cc90")
-		(at 183.5 117.38 -90)
+		(at 186.5 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D54"
@@ -25564,7 +25564,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "86b5ef32-3490-4096-8b19-f68518f0bb44")
-		(at 235.96 271.5)
+		(at 339.92 82.05)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R2"
@@ -25755,7 +25755,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "88b2f756-b7aa-4379-a593-ef544ab29ddb")
-		(at 236 21.5)
+		(at 239 39.5)
 		(property "Reference" "SW67"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -25976,7 +25976,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "89cbf2ce-e42e-4ad7-8c01-600c3269ab4e")
-		(at 86 97.88 -90)
+		(at 89 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D23"
@@ -26278,7 +26278,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "8a3dfdab-c865-40fd-be58-f29de3cedd82")
-		(at 60.5 21.5)
+		(at 63.5 39.5)
 		(property "Reference" "SW13"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -26499,7 +26499,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "8e2065d9-75d5-4114-a27e-7959b082ff5a")
-		(at 164 117.38 -90)
+		(at 167 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D48"
@@ -26801,7 +26801,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "90636651-2fe2-4f65-8a75-f0b4088bac1e")
-		(at 99.5 80)
+		(at 102.5 98)
 		(property "Reference" "SW28"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -27022,7 +27022,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "91342735-027e-4bf5-bdc2-7feca6a42acb")
-		(at 41 60.5)
+		(at 44 78.5)
 		(property "Reference" "SW9"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -27243,7 +27243,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "91e2a2b6-5991-4ea9-a2fd-b3471eb7dfc4")
-		(at 158 119)
+		(at 161 137)
 		(property "Reference" "SW48"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -27464,7 +27464,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "91ef7ecb-a0f7-4d73-abfc-06439ba03f47")
-		(at 261.5 19.88 -90)
+		(at 264.5 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D73"
@@ -27766,7 +27766,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "939f490d-feaf-43c2-bbae-5047525a86cf")
-		(at 203 97.88 -90)
+		(at 206 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D59"
@@ -28068,7 +28068,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "9408b0e5-9a31-43e5-bb79-db1c98cbc563")
-		(at 66.5 39.38 -90)
+		(at 69.5 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D14"
@@ -28370,7 +28370,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "965f2af3-ff7b-4c9f-8115-025b802260dd")
-		(at 99.5 119)
+		(at 102.5 137)
 		(property "Reference" "SW30"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -28591,7 +28591,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "98278870-478e-47a0-9ff8-87ddda780508")
-		(at 41 119)
+		(at 44 137)
 		(property "Reference" "SW12"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -28812,7 +28812,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "9918dde2-8327-4c3d-a02e-ffc4a5f71c95")
-		(at 300.5 58.88 -90)
+		(at 303.5 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D87"
@@ -29114,7 +29114,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "99972076-b58e-4525-9591-a0dff6548ebd")
-		(at 21.5 80)
+		(at 24.5 98)
 		(property "Reference" "SW4"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -29335,7 +29335,7 @@
 	(footprint "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
 		(layer "F.Cu")
 		(uuid "99a4b227-c668-4a3b-9577-72debe329ec8")
-		(at 236.91 232.5)
+		(at 376.75246 47.257723 180)
 		(descr "THT pad as test Point, diameter 3.0mm, hole diameter 1.5mm")
 		(tags "test point THT pad")
 		(property "Reference" "TP2"
@@ -29361,7 +29361,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -29374,7 +29374,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -29431,7 +29431,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0)
+			(at 0 0 180)
 			(size 3 3)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -29446,7 +29446,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "9bd16814-26da-49fe-bd94-2e799c18a959")
-		(at 281 117.38 -90)
+		(at 284 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D84"
@@ -29748,7 +29748,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "9e266b1d-da56-4351-87ee-f4b6392a47f1")
-		(at 119 80)
+		(at 122 98)
 		(property "Reference" "SW34"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -29969,7 +29969,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "9ecd4c19-f321-4620-8e11-ec3c42722424")
-		(at 177.5 119)
+		(at 180.5 137)
 		(property "Reference" "SW54"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -30190,7 +30190,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "9f26c601-1f06-4f82-87b4-142f81eea460")
-		(at 21.5 41)
+		(at 24.5 59)
 		(property "Reference" "SW2"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -30411,7 +30411,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "a148a8ba-9f32-4d26-a535-2e2c32238b21")
-		(at 216.5 99.5)
+		(at 219.5 117.5)
 		(property "Reference" "SW65"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -30632,7 +30632,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "a1c8d351-ea58-49c7-bbaa-e4ac86c8103e")
-		(at 60.5 60.5)
+		(at 63.5 78.5)
 		(property "Reference" "SW15"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -30853,7 +30853,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a248cea7-b2a1-41ac-80e8-52a6726c7b40")
-		(at 242 58.88 -90)
+		(at 245 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D69"
@@ -31155,7 +31155,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a5fb0481-bf25-42db-b5ff-86ced7645b40")
-		(at 242 39.38 -90)
+		(at 245 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D68"
@@ -31457,7 +31457,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a6c61405-851c-4c24-986c-c4210506c364")
-		(at 235.96 267.45)
+		(at 339.92 78)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R1"
@@ -31648,7 +31648,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "a7c85cb2-8a45-4849-99c1-fb42c5f2ae28")
-		(at 275 41)
+		(at 278 59)
 		(property "Reference" "SW80"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -31869,7 +31869,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "a958edf2-ad9a-4dc9-9f96-9ac3c462f4b2")
-		(at 47 58.88 -90)
+		(at 50 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D9"
@@ -32171,7 +32171,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "aa114e53-2a05-424d-9f0b-d7bde29dfd11")
-		(at 47 97.88 -90)
+		(at 50 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D11"
@@ -32473,7 +32473,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "ac018512-f6a8-4bae-8b78-4011872b89b9")
-		(at 86 39.38 -90)
+		(at 89 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D20"
@@ -32775,7 +32775,7 @@
 	(footprint "Keyboard_lib:ESP32_30pin"
 		(layer "F.Cu")
 		(uuid "aca1f07e-b9de-4fd1-9267-e8e526a318c5")
-		(at 319.32 37.33209 180)
+		(at 377.57246 42.039813 180)
 		(property "Reference" "U1"
 			(at 1.27246 -1.395187 90)
 			(unlocked yes)
@@ -33699,7 +33699,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "aec01882-0539-4b1c-9205-31cc679cf331")
-		(at 300.5 19.88 -90)
+		(at 303.5 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D85"
@@ -34001,7 +34001,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "af25917f-f189-4b8a-946b-3cb3970d18f4")
-		(at 125 78.38 -90)
+		(at 128 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D34"
@@ -34303,7 +34303,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "b0906574-59a7-4250-950c-df9722866e16")
-		(at 86 19.88 -90)
+		(at 89 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D19"
@@ -34605,7 +34605,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "b31a863d-203f-4855-b9a1-cf190c39923b")
-		(at 21.5 99.5)
+		(at 24.5 117.5)
 		(property "Reference" "SW5"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -34826,7 +34826,7 @@
 	(footprint "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
 		(layer "F.Cu")
 		(uuid "b439e04d-e476-487c-838c-6cc6d33f6a57")
-		(at 236.91 242.6)
+		(at 376.75246 37.157723 180)
 		(descr "THT pad as test Point, diameter 3.0mm, hole diameter 1.5mm")
 		(tags "test point THT pad")
 		(property "Reference" "TP4"
@@ -34852,7 +34852,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -34865,7 +34865,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -34922,7 +34922,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0)
+			(at 0 0 180)
 			(size 3 3)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -34937,7 +34937,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "b58f3f1c-675c-4732-b048-44c3f5dd207b")
-		(at 294.5 60.5)
+		(at 297.5 78.5)
 		(property "Reference" "SW87"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -35158,7 +35158,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "b5ec1e96-00d3-4b63-9729-fe04590731ce")
-		(at 138.5 119)
+		(at 141.5 137)
 		(property "Reference" "SW42"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -35379,7 +35379,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "b706b040-ddb0-4f82-905b-ad256faf8bfc")
-		(at 41 99.5)
+		(at 44 117.5)
 		(property "Reference" "SW11"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -35600,7 +35600,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "b74ea4ee-504f-4143-8716-e15b14a47172")
-		(at 242 19.88 -90)
+		(at 245 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D67"
@@ -35902,7 +35902,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "b9dfc9cc-e43d-49dc-92fc-30ac1408a0a3")
-		(at 183.5 39.38 -90)
+		(at 186.5 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D50"
@@ -36204,7 +36204,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "bb89286d-bf33-478c-bfba-51c5e8fb2cf0")
-		(at 125 58.88 -90)
+		(at 128 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D33"
@@ -36506,7 +36506,7 @@
 	(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "bbe653c8-be54-423f-a6ca-c0f460306781")
-		(at 235.96 275.55)
+		(at 339.92 86.1)
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=10.16mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 10.16mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R3"
@@ -36697,7 +36697,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "bca93ff8-c301-4e53-a3c5-6a5707242053")
-		(at 294.5 119)
+		(at 297.5 137)
 		(property "Reference" "SW90"
 			(at 0 -3.525 0)
 			(layer "Dwgs.User")
@@ -36918,7 +36918,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "bdddb898-5fff-48f4-bdd4-b1116d5be6b9")
-		(at 60.5 80)
+		(at 63.5 98)
 		(property "Reference" "SW16"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -37139,7 +37139,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "be793b58-2a27-437e-bca4-1023b9ab4f4e")
-		(at 21.5 60.5)
+		(at 24.5 78.5)
 		(property "Reference" "SW3"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -37360,7 +37360,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "bea8faa1-2664-43dd-88fd-7ba08a1ee59f")
-		(at 216.5 119)
+		(at 219.5 137)
 		(property "Reference" "SW66"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -37581,7 +37581,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "bf171e24-818d-4b94-8152-0c46f470c44b")
-		(at 255.5 99.5)
+		(at 258.5 117.5)
 		(property "Reference" "SW77"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -37802,7 +37802,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "bf69f4de-2249-4d20-b0b7-216be7fe266c")
-		(at 197 21.5)
+		(at 200 39.5)
 		(property "Reference" "SW55"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -38023,7 +38023,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "c0453073-83d6-43e6-8af4-38409b4059c4")
-		(at 158 99.5)
+		(at 161 117.5)
 		(property "Reference" "SW47"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -38244,7 +38244,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "c0914d55-b999-4bc6-9f43-82d55839ff26")
-		(at 119 60.5)
+		(at 122 78.5)
 		(property "Reference" "SW33"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -38465,7 +38465,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c2f74515-d24b-4537-9adf-2b0ef3000b30")
-		(at 203 117.38 -90)
+		(at 206 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D60"
@@ -38767,7 +38767,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c470d857-c966-464d-91be-2d511ca84bc5")
-		(at 320 117.38 -90)
+		(at 323 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D94"
@@ -39069,7 +39069,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c47aa0da-b444-4a08-902b-152589980231")
-		(at 27.5 58.88 -90)
+		(at 30.5 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D3"
@@ -39371,7 +39371,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c58af7f5-f40b-4ef5-9682-e764aae263c0")
-		(at 125 19.88 -90)
+		(at 128 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D31"
@@ -39673,7 +39673,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c6edb360-2fe6-4f9b-8ecf-157254bc536e")
-		(at 183.5 97.88 -90)
+		(at 186.5 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D53"
@@ -39975,7 +39975,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c74103bf-7cb1-4494-9d1d-ef25dd64a6b4")
-		(at 164 19.88 -90)
+		(at 167 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D43"
@@ -40277,7 +40277,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c7e4f4f9-eb2a-448e-b49b-a5451aa99343")
-		(at 164 78.38 -90)
+		(at 167 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D46"
@@ -40579,7 +40579,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "c85bcbee-471c-41cf-90dc-cce8fa08fd9d")
-		(at 27.5 78.38 -90)
+		(at 30.5 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D4"
@@ -40881,7 +40881,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "cb33b1c7-8334-4887-84c1-64f2300fc3df")
-		(at 203 19.88 -90)
+		(at 206 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D55"
@@ -41183,7 +41183,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "cbd6a800-626c-4c4a-8942-f6d6d3aa8f00")
-		(at 80 119)
+		(at 83 137)
 		(property "Reference" "SW24"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -41404,7 +41404,7 @@
 	(footprint "Package_SO:SOIC-28W_7.5x17.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "ccdf8781-ee00-42f1-b532-5c4afbaa3ce9")
-		(at 318.15 35.555 180)
+		(at 318 50 180)
 		(descr "SOIC, 28 Pin (JEDEC MS-013AE, https://www.analog.com/media/en/package-pcb-resources/package/35833120341221rw_28.pdf)")
 		(tags "SOIC SO")
 		(property "Reference" "U2"
@@ -41988,7 +41988,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "ce9834aa-0f6e-4094-96c2-614ac32f6e62")
-		(at 27.5 39.38 -90)
+		(at 30.5 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D2"
@@ -42290,7 +42290,7 @@
 	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "cf3b5244-bf40-4001-a8e2-1fe828765ee0")
-		(at 335.5 30.61)
+		(at 331 58.62 180)
 		(descr "Through hole straight socket strip, 1x08, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x08 2.54mm single row")
 		(property "Reference" "U3"
@@ -42361,44 +42361,14 @@
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -1.33 1.27)
-			(end -1.33 19.11)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "eebcd483-5128-49c4-98e8-940875943868")
-		)
-		(fp_line
-			(start -1.33 1.27)
-			(end 1.33 1.27)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "aa9af6ca-88e5-42b5-a246-074986b82161")
-		)
-		(fp_line
-			(start -1.33 19.11)
+			(start 1.33 1.27)
 			(end 1.33 19.11)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "7bfc296f-85ab-41ee-89b5-ee4e36a4b39c")
-		)
-		(fp_line
-			(start 0 -1.33)
-			(end 1.33 -1.33)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "2361a9a9-f62a-4df1-8c2e-1abd40dac1ec")
+			(uuid "424fb7cd-8d90-4d51-9f99-5d871756e5ef")
 		)
 		(fp_line
 			(start 1.33 -1.33)
@@ -42411,44 +42381,44 @@
 			(uuid "e2df1628-a7eb-43f8-9fb3-d711f9732400")
 		)
 		(fp_line
-			(start 1.33 1.27)
+			(start 0 -1.33)
+			(end 1.33 -1.33)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2361a9a9-f62a-4df1-8c2e-1abd40dac1ec")
+		)
+		(fp_line
+			(start -1.33 19.11)
 			(end 1.33 19.11)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
 			(layer "F.SilkS")
-			(uuid "424fb7cd-8d90-4d51-9f99-5d871756e5ef")
+			(uuid "7bfc296f-85ab-41ee-89b5-ee4e36a4b39c")
 		)
 		(fp_line
-			(start -1.77 -1.77)
-			(end 1.77 -1.77)
+			(start -1.33 1.27)
+			(end 1.33 1.27)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "b5a060de-f0a1-426e-834a-3bc801a573ce")
+			(layer "F.SilkS")
+			(uuid "aa9af6ca-88e5-42b5-a246-074986b82161")
 		)
 		(fp_line
-			(start -1.77 19.55)
-			(end -1.77 -1.77)
+			(start -1.33 1.27)
+			(end -1.33 19.11)
 			(stroke
-				(width 0.05)
+				(width 0.12)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "c54e078b-0e93-4c2e-822d-46c92050719e")
-		)
-		(fp_line
-			(start 1.77 -1.77)
-			(end 1.77 19.55)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "83bf5789-18f4-4b1b-9a5c-6c8ea3a4f3a5")
+			(layer "F.SilkS")
+			(uuid "eebcd483-5128-49c4-98e8-940875943868")
 		)
 		(fp_line
 			(start 1.77 19.55)
@@ -42461,34 +42431,44 @@
 			(uuid "eef11c9e-691a-44fb-aae0-61e211abffd9")
 		)
 		(fp_line
-			(start -1.27 -1.27)
-			(end 0.635 -1.27)
+			(start 1.77 -1.77)
+			(end 1.77 19.55)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "876f1b1d-ce93-4109-9ce9-879426327d81")
+			(layer "F.CrtYd")
+			(uuid "83bf5789-18f4-4b1b-9a5c-6c8ea3a4f3a5")
 		)
 		(fp_line
-			(start -1.27 19.05)
-			(end -1.27 -1.27)
+			(start -1.77 19.55)
+			(end -1.77 -1.77)
 			(stroke
-				(width 0.1)
+				(width 0.05)
 				(type solid)
 			)
-			(layer "F.Fab")
-			(uuid "180dd045-8421-466b-a589-751b6962911f")
+			(layer "F.CrtYd")
+			(uuid "c54e078b-0e93-4c2e-822d-46c92050719e")
 		)
 		(fp_line
-			(start 0.635 -1.27)
-			(end 1.27 -0.635)
+			(start -1.77 -1.77)
+			(end 1.77 -1.77)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b5a060de-f0a1-426e-834a-3bc801a573ce")
+		)
+		(fp_line
+			(start 1.27 19.05)
+			(end -1.27 19.05)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "cd2b7f8a-dfd7-4ba1-ad03-410e02eb36f2")
+			(uuid "e42164bf-4d3a-4e7a-b422-756fcdcda91a")
 		)
 		(fp_line
 			(start 1.27 -0.635)
@@ -42501,14 +42481,34 @@
 			(uuid "25bf396e-efd1-4912-9fcc-1d4186a844c4")
 		)
 		(fp_line
-			(start 1.27 19.05)
-			(end -1.27 19.05)
+			(start 0.635 -1.27)
+			(end 1.27 -0.635)
 			(stroke
 				(width 0.1)
 				(type solid)
 			)
 			(layer "F.Fab")
-			(uuid "e42164bf-4d3a-4e7a-b422-756fcdcda91a")
+			(uuid "cd2b7f8a-dfd7-4ba1-ad03-410e02eb36f2")
+		)
+		(fp_line
+			(start -1.27 19.05)
+			(end -1.27 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "180dd045-8421-466b-a589-751b6962911f")
+		)
+		(fp_line
+			(start -1.27 -1.27)
+			(end 0.635 -1.27)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "876f1b1d-ce93-4109-9ce9-879426327d81")
 		)
 		(fp_text user "${REFERENCE}"
 			(at 0 8.89 90)
@@ -42522,7 +42522,7 @@
 			)
 		)
 		(pad "1" thru_hole rect
-			(at 0 0)
+			(at 0 0 180)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -42533,7 +42533,7 @@
 			(uuid "366272ca-cd19-4864-b933-a85db2191e7c")
 		)
 		(pad "2" thru_hole circle
-			(at 0 2.54)
+			(at 0 2.54 180)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -42544,7 +42544,7 @@
 			(uuid "4ed8f599-21aa-4906-8433-e73fdeb11242")
 		)
 		(pad "3" thru_hole circle
-			(at 0 5.08)
+			(at 0 5.08 180)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -42555,7 +42555,7 @@
 			(uuid "ba8c92e0-6b2a-49cc-8063-cc63958d921a")
 		)
 		(pad "4" thru_hole circle
-			(at 0 7.62)
+			(at 0 7.62 180)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -42566,7 +42566,7 @@
 			(uuid "c2187ca6-2b79-491f-b48a-49bc77233e65")
 		)
 		(pad "5" thru_hole circle
-			(at 0 10.16)
+			(at 0 10.16 180)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -42577,7 +42577,7 @@
 			(uuid "9b03394d-c69f-49d8-90d5-226761af8107")
 		)
 		(pad "6" thru_hole circle
-			(at 0 12.7)
+			(at 0 12.7 180)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -42588,7 +42588,7 @@
 			(uuid "0c08b8f2-3daf-4c4a-9f99-8569ebf9492f")
 		)
 		(pad "7" thru_hole circle
-			(at 0 15.24)
+			(at 0 15.24 180)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -42599,7 +42599,7 @@
 			(uuid "b001cfff-ae03-4a75-b419-9380fc1e1f62")
 		)
 		(pad "8" thru_hole circle
-			(at 0 17.78)
+			(at 0 17.78 180)
 			(size 1.7 1.7)
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
@@ -42625,7 +42625,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "d0f0b833-074e-4ec6-9df5-9a0bc93e8e6b")
-		(at 261.5 117.38 -90)
+		(at 264.5 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D78"
@@ -42927,7 +42927,7 @@
 	(footprint "TestPoint:TestPoint_THTPad_D3.0mm_Drill1.5mm"
 		(layer "F.Cu")
 		(uuid "d20169ea-36fd-4e71-9b35-1f8a8c767472")
-		(at 236.91 237.55)
+		(at 376.75246 42.207723 180)
 		(descr "THT pad as test Point, diameter 3.0mm, hole diameter 1.5mm")
 		(tags "test point THT pad")
 		(property "Reference" "TP3"
@@ -42953,7 +42953,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -42966,7 +42966,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 0 0 0)
+			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
@@ -43023,7 +43023,7 @@
 			)
 		)
 		(pad "1" thru_hole circle
-			(at 0 0)
+			(at 0 0 180)
 			(size 3 3)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
@@ -43038,7 +43038,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "d47b956b-005f-461b-9dea-e8ae29123802")
-		(at 222.5 19.88 -90)
+		(at 225.5 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D61"
@@ -43340,7 +43340,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "d6147907-4f80-47dc-bc64-683b8d9e71a7")
-		(at 314 60.5)
+		(at 317 78.5)
 		(property "Reference" "SW91"
 			(at 0 -3.525 0)
 			(layer "Dwgs.User")
@@ -43561,7 +43561,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "d6d0ca1a-f239-4351-8ac7-676e9b3eee49")
-		(at 99.5 60.5)
+		(at 102.5 78.5)
 		(property "Reference" "SW27"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -43782,7 +43782,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "d8fbfa77-8292-4b1d-9cb1-a0b7dcd34b1d")
-		(at 138.5 41)
+		(at 141.5 59)
 		(property "Reference" "SW38"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -44003,7 +44003,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "da150539-d034-4983-a43e-022ab34ccc9c")
-		(at 158 80)
+		(at 161 98)
 		(property "Reference" "SW46"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -44224,7 +44224,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "da318bb0-e03a-4ff0-bf40-39a6559e72c2")
-		(at 320 58.88 -90)
+		(at 323 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D91"
@@ -44526,7 +44526,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "dca5e730-b488-4676-a243-dc44ca9a8fb8")
-		(at 183.5 19.88 -90)
+		(at 186.5 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D49"
@@ -44828,7 +44828,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "dd1bc5b5-45fe-48cf-b434-5d6998165d41")
-		(at 158 21.5)
+		(at 161 39.5)
 		(property "Reference" "SW43"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -45049,7 +45049,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "dd5cb0b3-686a-43cc-886c-ca1d467b432f")
-		(at 314 119)
+		(at 317 137)
 		(property "Reference" "SW94"
 			(at 0 -3.525 0)
 			(layer "Dwgs.User")
@@ -45270,7 +45270,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "de96603c-cb6d-4c26-8d57-7ed9f98ff806")
-		(at 177.5 41)
+		(at 180.5 59)
 		(property "Reference" "SW50"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -45491,7 +45491,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "df45fbe6-6a53-4cbf-8197-04b06e8ab730")
-		(at 222.5 97.88 -90)
+		(at 225.5 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D65"
@@ -45793,7 +45793,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "df7ad1d4-ddc9-4764-acbf-824fe3b8e08e")
-		(at 105.5 97.88 -90)
+		(at 108.5 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D29"
@@ -46095,7 +46095,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "dfbdda56-2639-4990-8c2e-90f6c80a0c2a")
-		(at 99.5 21.5)
+		(at 102.5 39.5)
 		(property "Reference" "SW25"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -46316,7 +46316,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e11a46a5-01c3-4e3c-ad9b-3c28cdea30e6")
-		(at 242 97.88 -90)
+		(at 245 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D71"
@@ -46618,7 +46618,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e121db6c-be11-48aa-b7c3-a855f10173a1")
-		(at 66.5 117.38 -90)
+		(at 69.5 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D18"
@@ -46920,7 +46920,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e157a6e4-ee44-4766-a42a-bb9f5e474aab")
-		(at 242 78.38 -90)
+		(at 245 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D70"
@@ -47222,7 +47222,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e23e2cf2-e82f-45a4-9918-e6f32be90065")
-		(at 164 58.88 -90)
+		(at 167 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D45"
@@ -47524,7 +47524,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "e26d59ee-25aa-4f5a-8960-1959a86af24d")
-		(at 119 99.5)
+		(at 122 117.5)
 		(property "Reference" "SW35"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -47745,7 +47745,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e4b60170-a647-4199-a055-96fbf73a6015")
-		(at 47 117.38 -90)
+		(at 50 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D12"
@@ -48047,7 +48047,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e576b182-4ba8-4288-b0d8-cd541fc4b1d6")
-		(at 300.5 39.38 -90)
+		(at 303.5 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D86"
@@ -48349,7 +48349,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "e67b3282-4865-48ac-91f4-184e4c851486")
-		(at 197 119)
+		(at 200 137)
 		(property "Reference" "SW60"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -48570,7 +48570,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e90ba046-51c9-4972-8532-49d8f1e19083")
-		(at 222.5 39.38 -90)
+		(at 225.5 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D62"
@@ -48872,7 +48872,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "e9e25965-bb99-460c-80d7-3a205d7a62b3")
-		(at 261.5 97.88 -90)
+		(at 264.5 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D77"
@@ -49174,7 +49174,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "eb182756-a576-4d4f-874d-465b1bf545d7")
-		(at 105.5 117.38 -90)
+		(at 108.5 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D30"
@@ -49476,7 +49476,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "ecbf2003-be8c-46c8-9d7c-5746881f3557")
-		(at 300.5 97.88 -90)
+		(at 303.5 115.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D89"
@@ -49778,7 +49778,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "ecf6ad16-3078-48d3-a880-e5a7412664ef")
-		(at 216.5 80)
+		(at 219.5 98)
 		(property "Reference" "SW64"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -49999,7 +49999,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "ee87f492-75f8-413c-a384-85ea4e6d4c5f")
-		(at 294.5 80)
+		(at 297.5 98)
 		(property "Reference" "SW88"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -50220,7 +50220,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "f2901c06-475c-46ba-b970-ae620509948c")
-		(at 105.5 78.38 -90)
+		(at 108.5 96.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D28"
@@ -50522,7 +50522,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "f2de8590-c703-4f05-ab32-1819e2c838e9")
-		(at 41 41)
+		(at 44 59)
 		(property "Reference" "SW8"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -50743,7 +50743,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "f36dccec-c306-4aea-bc58-f594145b5b5b")
-		(at 236 41)
+		(at 239 59)
 		(property "Reference" "SW68"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -50964,7 +50964,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "f42ed5d3-3f60-4d2e-b4da-670e8eef2e9b")
-		(at 21.5 119)
+		(at 24.5 137)
 		(property "Reference" "SW6"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -51185,7 +51185,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "f446e93e-b752-4dfd-9b8f-2f18a1cb92a9")
-		(at 66.5 58.88 -90)
+		(at 69.5 76.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D15"
@@ -51487,7 +51487,7 @@
 	(footprint "Keyboard_lib:Gateron-KS33-Solderable-1U"
 		(layer "F.Cu")
 		(uuid "f6602eee-f81f-472c-94ac-538de8169780")
-		(at 177.5 80)
+		(at 180.5 98)
 		(property "Reference" "SW52"
 			(at 0 -3.5 0)
 			(layer "Dwgs.User")
@@ -51708,7 +51708,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "f828fffa-3aa6-4c69-b3ac-eebc0290acfb")
-		(at 125 117.38 -90)
+		(at 128 135.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D36"
@@ -52010,7 +52010,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "fc706bcb-8e6c-4e3f-9237-5f42fffc1543")
-		(at 281 19.88 -90)
+		(at 284 37.88 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D79"
@@ -52312,7 +52312,7 @@
 	(footprint "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal"
 		(layer "F.Cu")
 		(uuid "ff577db0-2b8a-4992-b1da-2a73839a9e97")
-		(at 47 39.38 -90)
+		(at 50 57.38 -90)
 		(descr "Diode, DO-35_SOD27 series, Axial, Horizontal, pin pitch=7.62mm, length*diameter=4*2mm^2, http://www.diodes.com/_files/packages/DO-35.pdf")
 		(tags "Diode DO-35_SOD27 series Axial Horizontal pin pitch 7.62mm  length 4mm diameter 2mm")
 		(property "Reference" "D8"
@@ -52614,11 +52614,11 @@
 	(footprint "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
 		(layer "F.Cu")
 		(uuid "ffdd33d3-5164-4849-8f9b-d0f662287942")
-		(at 335.25 17)
+		(at 309.75 17)
 		(descr "Alps rotary encoder, EC11E... with switch, vertical shaft, http://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC11/EC11E15204A3.html")
 		(tags "rotary encoder")
 		(property "Reference" "SW95"
-			(at 2.8 -4.7 0)
+			(at -0.25 -3 0)
 			(layer "F.SilkS")
 			(uuid "5a01988c-a9b3-4c63-ab11-a1de5b3c2963")
 			(effects
@@ -52940,7 +52940,7 @@
 			(uuid "9ff12915-d59b-4d9b-b7b6-557a6c0ab5cc")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 11.1 6.3 0)
+			(at 2.75 0 90)
 			(layer "F.Fab")
 			(uuid "20176008-8c8d-42fd-b030-ea7056667181")
 			(effects
